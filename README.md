@@ -1,2 +1,31 @@
-ComfyUI_OmniShotCut
+# ComfyUI_OmniShotCut
+
 [ComfyUI_OmniShotCut](https://github.com/GG-A9/ComfyUI_OmniShotCut): Video slicing tool based on OmniShotCut
+
+---
+
+1.Installation  
+-----
+  In the ./ComfyUI/custom_nodes directory, run the following:   
+```
+git clone https://github.com/GG-A9/ComfyUI_OmniShotCut
+```
+2.requirements  
+----
+```
+pip install -r requirements.txt
+```
+3.checkpoints
+----
+```
+cd ../../ComfyUI_OmniShotCut/checkpoints
+git clone https://huggingface.co/uva-cv-lab/OmniShotCut/resolve/main/OmniShotCut_ckpt.pth
+```
+```
+ComfyUI/custom_nodes/ComfyUI_OmniShotCut
+├── checkpoints/
+│   └── OmniShotCut_ckpt.pth
+```
+4. Example
+----
+![]
