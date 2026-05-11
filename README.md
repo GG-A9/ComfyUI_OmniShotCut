@@ -26,6 +26,11 @@ ComfyUI/custom_nodes/ComfyUI_OmniShotCut
 ├── checkpoints/
 │   └── OmniShotCut_ckpt.pth
 ```
-4. Example
+4.Example
 ----
-![]
+![Workflow Preview](https://github.com/GG-A9/ComfyUI_OmniShotCut/raw/main/workflow/Snipaste_.png)
+----
+5.Credits🤗🤗🤗
+---
+* Special thanks to the creators of [OmniShotCut](https://github.com/UVA-Computer-Vision-Lab/OmniShotCut) for their foundational work.
+* This project is inspired by / built upon [OmniShotCut].
