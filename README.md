@@ -6,6 +6,8 @@
 
 1.Installation  
 -----
+Need to install [ffmpeg](https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-full.7z) first.
+
   In the ./ComfyUI/custom_nodes directory, run the following:   
 ```
 git clone https://github.com/GG-A9/ComfyUI_OmniShotCut
